@@ -1,7 +1,0 @@
-.git
-*.url
-README.md
-Прочти меня.txt
-Dockerfile
-docker-compose.yml
-.dockerignore

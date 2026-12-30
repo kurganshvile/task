@@ -1,9 +1,0 @@
-.git
-*.url
-*.bak
-README.md
-Прочти меня.txt
-pwa_setup.py
-Dockerfile
-docker-compose.yml
-.dockerignore
